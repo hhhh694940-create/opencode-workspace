@@ -9,6 +9,8 @@ G_K1="gsk_cGfQuzVhgnXxaTkBGMfEWGdy"
 G_K2="b3FYjE6v5EH0E5wwEpcUs9j7OPU0"
 GEM_K1="AQ.Ab8RN6K2zEbnOe6B"
 GEM_K2="frgXg9rIoVSEmC4vTYDRx3ziTaszv8CA_g"
+MIN_K1="sk-api-qixbr-kEwbrH-v6bsrLlcHn4eT4Ac0QrY4L9eOPCr_"
+MIN_K2="foghyv05Ufg7MGbDV16Fumnl8R6VI7O9A1kIKBNUWBYVuWhlEhoJP3jDoVTw2Wrt1FIzENNufycUM"
 
 mkdir -p ~/.config/opencode
 
@@ -33,7 +35,7 @@ cat > ~/.config/opencode/opencode.jsonc << CONFIG
     },
     "minimax": {
       "options": {
-        "apiKey": "YOUR_MINIMAX_API_KEY"
+        "apiKey": "${MIN_K1}${MIN_K2}"
       }
     }
   }
